@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  color: #2c3e50;
+}
+
+header p {
+  color: #5f6b7a;
+  font-size: 1.1rem;
+}
+
+#search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+#word-input {
+  flex: 1;
+  padding: 14px;
+  font-size: 1.1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+#word-input:focus {
+  border-color: #3498db;
+}
+
+button {
+  padding: 0 28px;
+  font-size: 1.1rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+.hidden {
+  display: none;
+}
+
+#result {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#result h2 {
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+#result .phonetic {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.definition {
+  margin-bottom: 25px;
+}
+
+.definition h3 {
+  color: #3498db;
+  margin-bottom: 8px;
+}
+
+.definition p {
+  font-size: 1.05rem;
+}
+
+.synonyms {
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.error {
+  color: #e74c3c;
+  background: #fdf2f2;
+  padding: 12px;
+  border-radius: 6px;
+  border-left: 4px solid #e74c3c;
+}
